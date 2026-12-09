@@ -1,18 +1,106 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Roger Lo portfolio: AI governance, disaster simulation, civic systems, and responsibility-chain research."
-    />
-    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
-    <title>Roger Lo - Responsibility Chain Portfolio</title>
-    <script type="module" crossorigin src="./assets/index-CPTXCRey.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-HvUXOcHC.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
-</html>
+<!doctype html><html lang="zh-Hant"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>借放一下 · Personal Observatory</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ed;color:#24231f;font:15px/1.65 system-ui,sans-serif}button,summary{cursor:pointer}a,button{color:inherit}button{background:none;border:0;font:inherit;padding:4px}header,footer{height:54px;display:flex;align-items:center;justify-content:space-between;padding:0 3vw}header .brand{font:24px serif}nav button{min-width:36px;min-height:40px}header{border-bottom:1px solid #d1cdc1}.brand{font:italic 23px Georgia}nav{display:flex;gap:15px}footer{height:44px;border-top:1px solid #d1cdc1;justify-content:flex-end;gap:12px}main{height:calc(100dvh - 98px);overflow:auto;scrollbar-width:thin;scrollbar-color:#9d988c transparent;cursor:grab}#floor{display:flex;width:max-content;align-items:start;min-height:100%;padding-right:5vw}.wall{position:relative;width:var(--wall);height:var(--height);flex:none}figure,section,h1,h2,h3,p{margin:0}figure,.leaf,.case,.bio,h1{position:absolute}img,video{width:100%;display:block}figure>button{display:block;width:100%;padding:0}figure img,figure video{max-height:var(--max,390px);object-fit:contain;object-position:left center}h1,h2,h3,.leaf summary{font-family:Georgia,"Songti TC",serif;font-weight:400}.entrance h1{left:6%;top:6%;font-size:clamp(49px,5.4vw,80px);letter-spacing:-.06em}.leaf{border-top:1px solid #ada99c;padding:9px 0;min-width:135px}.leaf summary{font-size:22px}.leaf p,.note p{white-space:pre-line}.leaf p{max-width:250px}figcaption,small,dt,footer{font:12px/1.6 ui-monospace,monospace}figcaption{margin-top:7px}.note{position:relative;margin-top:6px;background:#f6f4ed;z-index:2}.case,.bio{border-top:1px solid #827e72;padding-top:12px;background:#f6f4ed}.case h3,.bio h2{font-size:33px}.case video,.case img{aspect-ratio:16/9;object-fit:contain;background:#202523;margin:12px 0}.case button{display:block;width:100%;padding:0}.case details,.bio details{padding-bottom:12px}.case details p{margin:10px 0}.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stats div,.bio article{border-top:1px solid #c6c2b6;padding:9px 0}.stats dd{font:24px Georgia;margin:3px 0}.source,.bio p{font-size:13px}.bio h3{font-size:20px}.bio h2{margin-bottom:12px}a:hover,button:hover,summary:hover{color:#8a4532}:focus-visible{outline:2px solid #96543b;outline-offset:3px}@media(max-width:600px){header{padding:0 12px}.brand{font-size:17px}nav{gap:4px}nav button{font-size:12px}.leaf summary{font-size:20px}}
+#floor{display:block;position:relative;padding:0}.wall{display:contents}#glass figcaption{position:absolute;left:105%;bottom:10%;width:clamp(130px,19vw,255px)}#glass figcaption button{font:16px/1.8 Georgia,"Songti TC",serif;text-align:left}#train video{max-height:145px}#glass img{max-height:none}main{overscroll-behavior:contain}
+.case:has(details[open]) + .case{transform:translateX(var(--expanded-gap))}
+</style><header><button class="brand" data-go="entry" aria-label="回到夕陽">相</button><nav><button data-go="reading" aria-label="閱讀">閱</button><button data-go="music" aria-label="音樂">音</button><button data-go="projects" aria-label="專案">案</button><button data-go="cv" aria-label="履歷">歷</button></nav></header><main tabindex="0" aria-label="展場"><div id="floor"><section class="wall entrance" id="entry" aria-label="借放一下"></section><section class="wall" id="reading" aria-label="閱讀"></section><section class="wall" id="music" aria-label="音樂與電影"></section><section class="wall" id="projects" aria-label="專案"><article class="case"><small>新北淡水、八里 / 疏散模擬</small><h3>MATSim / PlanB</h3><video controls playsinline preload="metadata" poster="media/matsim.png" aria-label="MATSim 迭代模擬影片" src="media/matsim.mp4"></video><details><summary>大規模海嘯撤離動態模擬核心</summary><p>如果淹水範圍每分鐘都在變，車流能否在反覆調整路徑後，讓更多人及時撤離？</p><p>負責街道級模擬核心，將靜態路由改為以使用者均衡為目標的多代理人迭代。模型納入逐分鐘淹水事件、運具選擇與路徑分配。</p><dl class="stats"><div><dt>初次迭代成功撤離</dt><dd>24,068 人</dd></div><div><dt>迭代後成功撤離</dt><dd>76,882 人</dd></div><div><dt>共同演化迭代</dt><dd>500+ 次</dd></div><div><dt>模擬撤離人數差</dt><dd>+52,814 人</dd></div></dl><p>情境涵蓋約 20 萬人口。車流抽樣採 3,500 輛虛擬車，權重為 1:18。人口與車輛分別計數。</p><p class="source">兩個撤離人數均為模擬輸出。</p></details></article>
+<article class="case"><small>監理規則 / 版本與案件</small><h3>RuleOps</h3><button class="rule-cover" aria-label="展開 RuleOps 專案"><img src="media/ruleops.svg" alt="RuleOps 規則血緣研究圖"></button><details id="rule"><summary>規則血緣與分流重播</summary><p>同一件案件換用候選規則之後，分流結果還一樣嗎？用固定輸入重播，再沿著規則版本回查來源。</p><dl class="stats"><div><dt>選取的金管會指引段落</dt><dd>7 段</dd></div><div><dt>重播樣本</dt><dd>5 個合成案件</dd></div><div><dt>比較版本</dt><dd>2 組</dd></div><div><dt>重播紀錄</dt><dd>10 筆</dd></div></dl><p class="source">比較種子設定與未發布的候選版本。</p></details></article></section><section class="wall" id="cv"><div class="bio"><h2>履歷</h2><div>
+<article><small>2025.09 起</small><div><h3>金融科技實習 · AI 專案管理</h3><p>建置專案知識網，整理文件來源、關聯與負責人。開發流程涵蓋需求、驗收條件與合規審查。</p></div></article>
+<article><small>2025.09–2026.01</small><div><h3>城市科學實驗室 · 實習研究員</h3><p>整合 OpenStreetMap 路網與 MATSim，研究都市交通及疏散情境。</p></div></article>
+<article><small>2024.07–2025.02</small><div><h3>AIFlight Tech · 共同創辦人</h3><p>共同創辦金融科技團隊，開發 AFG 與 TrustTrace，以語音情緒辨識輔助防詐與保險理賠篩查。負責產品迭代、客戶訪談與提案。團隊獲教育部 U-start 第一期 35 萬元補助。</p></div></article>
+<article><small>2023.06–2024.02</small><div><h3>國科會計畫 · 研究助理</h3><p>以爬蟲與 Whisper 建立影片轉錄流程，證交所影片處理時間縮短 75%。</p></div></article>
+<article><small>2023.06–2023.12</small><div><h3>NLP 研發助理</h3><p>將語音情緒辨識模型從 TensorFlow 遷移到 PyTorch，協助部署語音轉文字服務。</p></div></article>
+<article><small>學歷</small><div><h3>金融科技與資訊安全碩士專班</h3><p>2025.09 入學，預計 2027.06 畢業。學士主修資訊與財金管理（2020–2024）。</p></div></article>
+</div></div></section></div></main><footer><button id="minus" aria-label="縮小">−</button><output>100%</output><button id="plus" aria-label="放大">＋</button><button id="all">全場</button></footer><script>
+const works={
+ sunset:['借放一下','攝影','借放一下'],
+ ice:['冰川','攝影','借放一下'],
+ glass:['玻璃上的雲','攝影','不小心翻到奧山由之的書 真美\n\n喜歡旁邊的公園'],
+ train:['平交道','錄像','五蘊皆空'],
+ river:['隔河','錄像','在14小時飛機上看了 《Sirât》 ，完全看不懂但大為震撼'],
+ lake:['山湖','攝影','旅行的意義在於公車上打瞌睡的磕磕碰碰\n在於Do nothing 的喜悅'],
+ distance:['窗上的距離','攝影','立体ㄉ'],
+ hill:['山坡','攝影','園丁跟他的幾百年沒洗底片'],
+ winter:['展場','攝影',''],
+ okuyama:['奧山由之','攝影書','不小心翻到奧山由之的書 真美'],
+ heart:['《心經》','閱讀','照見五蘊皆空，度一切苦厄。'],
+ dragon:['《東大特訓班》','漫畫','東大特訓班'],
+ film:['《Sirât》','電影','完全看不懂但大為震撼'],
+ song:['you’ll see','音樂','我看著站在遠方的你 / you’ll see — dropp (2018)'],
+ diamond:['《金剛經》','閱讀','應無所住而生其心。']
+};
+
+const $=s=>document.querySelector(s),view=$('main'),floor=$('#floor');
+const rooms={
+ entry:['sunset','ice'],
+ reading:['glass','okuyama','dragon','heart','train','diamond'],
+ music:['lake','song','river','film','distance','winter','hill']
+};
+function exhibit(id){
+ const [name,type,quote]=works[id];
+ if(type!=='攝影'&&type!=='錄像'){
+ const el=document.createElement('details');el.className='leaf';const label=document.createElement('summary');label.textContent=name;el.append(label);const p=document.createElement('p');p.textContent=quote;el.append(p);return el}
+ const el=document.createElement('figure'),visual=document.createElement(type==='錄像'?'video':'img'),note=document.createElement('div');note.className='note';note.hidden=true;
+ const original=document.createElement('p');original.textContent=quote;note.append(original);
+ if(type==='錄像'){visual.src='media/'+id+'.mp4';visual.controls=true;visual.playsInline=true;visual.preload='metadata';visual.poster='media/'+id+'.jpg';visual.setAttribute('aria-label',name);el.append(visual);const b=document.createElement('button');b.textContent='原文';b.onclick=()=>note.hidden=!note.hidden;el.append(b)}
+ else {visual.src='media/'+id+'.jpg';visual.alt=name;const b=document.createElement('button');b.append(visual);b.onclick=()=>note.hidden=!note.hidden;el.append(b)}
+ if(id==='glass'){
+  const caption=document.createElement('figcaption'),jump=document.createElement('button');
+  jump.textContent='不小心翻到奧山由之的書 真美';
+  jump.onclick=()=>visit('okuyama');caption.append(jump);el.append(caption);
+  el.firstChild.onclick=jump.onclick;
+ }else el.append(note);
+ return el
+}
+for(const [room,ids] of Object.entries(rooms))for(const id of ids){
+ const el=exhibit(id);el.id=id;$('#'+room).append(el);
+}
+function place(el,x,y,w){Object.assign(el.style,{left:x+'px',top:y+'px',width:w+'px'})}
+function layout(){
+ const W=view.clientWidth,H=view.clientHeight,m=W<680;
+ const pad=Math.max(20,W*.065),bookWidth=m?175:220;
+ const hero=Math.min(W*(m?.75:.55),H*.56),heroX=m?pad:W*.22;
+ const glassWidth=Math.min(W*.48,345),glassX=pad,glassY=Math.max(H*.69,H*.055+hero+110);
+ const booksY=glassY+glassWidth*.80+90;
+ const projectX=Math.max(W+Math.min(130,W*.16),W*.89+Math.min(230,W*.32)+70),card=Math.min(535,W*.85);
+ const cases=document.querySelectorAll('.case');
+ place($('#sunset'),heroX,H*.05,hero);
+ place($('#ice'),W*.89,H*.27,Math.min(230,W*.32));
+ place($('#glass'),glassX,glassY,glassWidth);
+ place($('#okuyama'),pad,booksY,bookWidth);
+ const comicX=Math.min(glassX+glassWidth*1.05,W-pad-bookWidth);
+ const comicY=booksY+(m?96:24);
+ place($('#dragon'),comicX,comicY,bookWidth);
+ place($('#heart'),pad,booksY+330,bookWidth);
+ place($('#diamond'),pad+bookWidth+55,booksY+465,bookWidth);
+ place($('#train'),pad+bookWidth+75,booksY+280,Math.min(245,W*.40));
+ const musicY=booksY+700, musicX=pad;
+ place($('#lake'),musicX,musicY,Math.min(430,W*.69));
+ place($('#song'),musicX+Math.min(460,W*.73),musicY+100,210);
+ place($('#river'),musicX+100,musicY+405,Math.min(370,W*.67));
+ place($('#film'),musicX+Math.min(495,W*.92),musicY+500,165);
+ place($('#distance'),musicX+650,musicY+235,310);
+ place($('#winter'),musicX+1030,musicY+430,250);
+ place($('#hill'),musicX+1330,musicY+300,290);
+ place(cases[0],projectX,H*.10,card);
+ const ruleX=projectX+card/2+W*.34;
+ const ruleY=H*.84-cases[1].querySelector('.rule-cover').offsetTop;
+ place(cases[1],ruleX,ruleY,card*.90);
+ cases[1].style.setProperty('--expanded-gap',Math.max(0,projectX+card+16-ruleX)+'px');
+ const bioX=projectX+2*card+Math.max(105,W*.13)+150;
+ place($('.bio'),bioX,H*.36,Math.min(530,W-40));
+ floor.style.width=Math.max(1750,bioX+590)+'px';
+ floor.style.height=(musicY+900)+'px';
+}
+let scale=1;function zoom(n){const old=scale;scale=n;const x=(view.scrollLeft+view.clientWidth/2)/old,y=(view.scrollTop+view.clientHeight/2)/old;floor.style.zoom=n;view.scrollTo(x*n-view.clientWidth/2,y*n-view.clientHeight/2);$('output').textContent=Math.round(n*100)+'%'}
+function visit(id){
+ if(id==='entry'){zoom(1);view.scrollTo(0,0);return}
+ if(scale<.7)zoom(1);
+ const landmarks={reading:'#glass',music:'#lake',projects:'.case',cv:'.bio'};
+ const el=$(landmarks[id]||'#'+id);if(el.matches('details'))el.open=true;
+ view.scrollTo(Math.max(0,el.offsetLeft*scale-24),Math.max(0,el.offsetTop*scale-30));
+}
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>visit(b.dataset.go));$('#minus').onclick=()=>zoom(Math.max(.2,scale-.15));$('#plus').onclick=()=>zoom(Math.min(1.6,scale+.15));$('#all').onclick=()=>{zoom(Math.min(view.clientWidth/floor.offsetWidth,view.clientHeight/floor.offsetHeight));view.scrollTo(0,0)};
+$('.rule-cover').onclick=()=>$('#rule').open=!$('#rule').open;
+let drag;view.onpointerdown=e=>{if(e.pointerType!=='mouse'||e.target.closest('a,button,video,details'))return;drag=[e.clientX,e.clientY,view.scrollLeft,view.scrollTop];view.setPointerCapture(e.pointerId)};view.onpointermove=e=>{if(drag)view.scrollTo(drag[2]+drag[0]-e.clientX,drag[3]+drag[1]-e.clientY)};view.onlostpointercapture=()=>drag=null;
+layout();window.addEventListener('resize',layout)
+</script></html>
